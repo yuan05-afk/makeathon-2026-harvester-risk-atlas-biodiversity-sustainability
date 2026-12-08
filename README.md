@@ -7,10 +7,10 @@
 [![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![MapLibre](https://img.shields.io/badge/MapLibre-GL-323232?logo=maplibre&logoColor=white)](https://maplibre.org/)
 [![Live Demo](https://img.shields.io/badge/Live_Demo-harvester--risk--atlas.vercel.app-111111)](https://harvester-risk-atlas.vercel.app/)
-[![EthnoHack 2026](https://img.shields.io/badge/EthnoHack_2026-Track_3:_Biodiversity_%26_Sustainability-2E5F3E)](https://ethnohack2026.devpost.com/)
+[![EthnoHack 2026](https://img.shields.io/badge/EthnoHack_2026-1st_Prize,_Track_3:_Biodiversity_%26_Sustainability-B8860B)](https://ethnohack2026.devpost.com/)
 [![Licence: MIT](https://img.shields.io/badge/Licence-MIT-596069)](LICENSE)
 
-**EthnoHack 2026** submission, **Track 3: Biodiversity & Sustainability**. Team: **Yuan Andrei C. Mariano** and **Alicia Jhyle Vilale**.
+**Winner: 1st Prize, Track 3 (Biodiversity & Sustainability), EthnoHack 2026.** Team: **Yuan Andrei C. Mariano** and **Alicia Jhyle Vilale**.
 
 <p align="center">
   <img src="submission/gallery/01-overview.png" width="880" alt="Harvester Risk Atlas overview: the question, the hotspot map of the Philippines, and 5 plants that need attention now" />
